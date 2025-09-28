@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container my-5">
+  <div class="row align-items-center">
+    <div class="col-md-4 text-center">
+      <img src="{{ url_for('static', filename='images/Arafa.jpeg') }}" class="rounded-circle shadow-lg profile-img" alt="Profile">
+    </div>
+    <div class="col-md-8">
+      <h2 class="fw-bold"> haiiii, Aku Arafa Syahputra</h2>
+      <p class="lead">Seorang pelajar di smkn 1 karang baru. Aku masuk ke smkn 1 karang baru dan memilih jurusan RPL dan akhirnya dapat masuk di kelas XI RPL 1. selain itu, aku juga memiliki prestasi di sekolah, aku pernah memenangkan sebuah lomba tingkat provinsi, yaitu lomba LKS Bidang lomba LANSCAPE AND GARDENING. Di provinsi aku juara 1 dan membawa nama sekolah ke tingkat Nasional. dan di Nasional aku berhasil membawa Mendali Perunggu. itu adalah pengalaman yang paling menyenangkan, selain mendapat ilmu aku juga dapet kawan-kawan se-indonesia. untuk tau lebih lengkap tentang diriku kepoin akun instagram @paaaa.2204.</p>
+      <h4> Skill</h4>
+      <ul class="list-inline">
+        <li class="list-inline-item badge bg-primary m-1">Python</li>
+        <li class="list-inline-item badge bg-success m-1">Flask</li>
+        <li class="list-inline-item badge bg-info m-1">HTML & CSS</li>
+        <li class="list-inline-item badge bg-warning m-1">Bootstrap</li>
+      </ul>
+      <h4 class="mt-4"> Connect with Me</h4>
+      <div class="social-icons">
+        <a href="https://github.com/account" target="_blank"><i class="fab fa-github"></i></a>
+        <a href="https://www.instagram.com/paaaa_2204?igsh=MTZlaTY0ZHo3enVwbw==" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.tiktok.com/@afa.pa?_t=ZS-905yOHmXv1N&_r=1" target="_blank"><i class="fab fa-tiktok"></i></a>
+        <a href="https://wa.me/qr/LSP4BUXGOHVWD1" target="_blank"><i class="fab fa-whatsapp"></i></a>
+        <a href="https://www.instagram.com/paaaa_2204?igsh=MTZlaTY0ZHo3enVwbw==" target="_blank"><i class="fab fa-facebook"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

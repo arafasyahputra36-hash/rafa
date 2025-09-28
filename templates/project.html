@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="container my-5">
+  <h2 class="text-center fw-bold mb-4">project</h2>
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card project-card shadow-sm">
+        <img src="{{ url_for('static', filename='images/fiqma.webp') }}" class="card-img-top" alt="Project 1">
+        <div class="card-body">
+          <h5 class="card-title">Project Figma</h5>
+          <p class="card-text">aplikasi dan platform desain kolaboratif berbasis cloud yang digunakan untuk mendesain antarmuka pengguna (UI), membuat prototipe, dan berkolaborasi secara real-time.</p>
+          <a href="#" class="btn btn-outline-primary btn-sm">Detail</a>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card project-card shadow-sm">
+        <img src="{{ url_for('static', filename='images/python.jpeg') }}" class="card-img-top" alt="Project 2">
+        <div class="card-body">
+          <h5 class="card-title">Project Python</h5>
+          <p class="card-text">Python adalah bahasa pemrograman tingkat tinggi yang dapat ditafsirkan dan banyak digunakan untuk berbagai aplikasi, termasuk pengembangan web, analisis data, pembelajaran mesin, kecerdasan buatan, dan otomatisasi. Sintaksnya yang sederhana, mudah dibaca, dan pustakanya yang luas menjadikannya pilihan populer, baik bagi pengembang pemula maupun berpengalaman.</p>
+          <a href="#" class="btn btn-outline-primary btn-sm">Detail</a>
+        </div>
+      </div>
+      </div>
+    <div class="col-md-4">
+      <div class="card project-card shadow-sm">
+        <img src="{{ url_for('static', filename='images/html.webp') }}" class="card-img-top" alt="Project 2">
+        <div class="card-body">
+          <h5 class="card-title">Project HTML</h5>
+          <p class="card-text">HTML berfungsi sebagai kerangka dasar website, mendefinisikan elemen-elemen seperti teks, gambar, video, dan tautan menggunakan kode khusus yang disebut tag agar dapat ditampilkan oleh peramban web. </p>
+          <a href="#" class="btn btn-outline-primary btn-sm">Detail</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}
